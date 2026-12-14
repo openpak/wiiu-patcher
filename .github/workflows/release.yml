@@ -14,7 +14,7 @@ jobs:
   build:
     runs-on: ubuntu-22.04
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - run: docker build . -t builder
       - run: docker run --rm -v ${PWD}:/app -w /app builder
       - run: ls -la dist/OpenPak-Wii-U-Patcher.wuhb dist/Inkay-openpak.wms dist/Inkay-openpak.wps
